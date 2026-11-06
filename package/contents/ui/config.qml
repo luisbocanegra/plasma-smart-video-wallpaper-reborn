@@ -1985,6 +1985,7 @@ ColumnLayout {
                 interval: Kirigami.Units.veryLongDuration
                 onTriggered: {
                     previewPlayer.playerSource = videoPreview.playerSource;
+                    previewPlayer.play();
                     videoPreview.visible = true;
                 }
             }
@@ -2000,6 +2001,7 @@ ColumnLayout {
                     debugEnabled: true
                     anchors.fill: parent
                     crossfadeEnabled: false
+                    loops: MediaPlayer.Infinite
                     audioFadeInOutDuration: root.cfg_AudioFadeInOutDuration * 1000
                     fillBlur: root.cfg_FillBlur
                     fillMode: root.cfg_FillMode
