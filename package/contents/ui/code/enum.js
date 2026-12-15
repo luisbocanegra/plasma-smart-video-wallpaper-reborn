@@ -37,7 +37,8 @@ const PauseMode = {
   MaximizedOrFullScreen: 0,
   ActiveWindowPresent: 1,
   WindowVisible: 2,
-  Never: 3
+  Never: 3,
+  Fullscreen: 4
 };
 
 const BlurMode = {
@@ -46,7 +47,8 @@ const BlurMode = {
   WindowVisible: 2,
   VideoPaused: 3,
   Always: 4,
-  Never: 5
+  Never: 5,
+  Fullscreen: 6
 };
 
 const MuteMode = {
@@ -56,4 +58,5 @@ const MuteMode = {
   AnotherAppPlayingAudio: 3,
   Never: 4,
   Always: 5,
+  Fullscreen: 6
 };

@@ -27,6 +27,7 @@
         1: when a visible window is active
         2: when a window is visible
         3: never
+        4: when a full-screen window exists
     -->
     <entry name="PauseMode" type="Int">
       <default>0</default>
@@ -49,6 +50,7 @@
         3: video is paused
         4: always
         5: never
+        6: when a full-screen window exists
     -->
     <entry name="BlurMode" type="Int">
       <default>5</default>
@@ -131,6 +133,7 @@
         3: TODO application playing audio
         4: never
         5: always
+        6: when a full-screen window exists
     -->
     <entry name="MuteMode" type="Int">
       <default>5</default>
@@ -179,6 +182,7 @@
         1: when a visible window is active
         2: when a window is visible
         3: never
+        4: when a full-screen window exists
     -->
     <entry name="AlternativePlaybackRateMode" type="Int">
       <default>3</default>

@@ -127,6 +127,10 @@ ColumnLayout {
                 value: Enum.MuteMode.MaximizedOrFullScreen
             },
             {
+                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Full-screen windows"),
+                value: Enum.MuteMode.Fullscreen
+            },
+            {
                 text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Active window"),
                 value: Enum.MuteMode.ActiveWindowPresent
             },
@@ -162,6 +166,10 @@ ColumnLayout {
             {
                 text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Maximized or full-screen windows"),
                 value: Enum.BlurMode.MaximizedOrFullScreen
+            },
+            {
+                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Full-screen windows"),
+                value: Enum.BlurMode.Fullscreen
             },
             {
                 text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Active window"),
@@ -865,6 +873,10 @@ ColumnLayout {
                     value: Enum.PauseMode.MaximizedOrFullScreen
                 },
                 {
+                    text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Full-screen windows"),
+                    value: Enum.PauseMode.Fullscreen
+                },
+                {
                     text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Active window"),
                     value: Enum.PauseMode.ActiveWindowPresent
                 },
@@ -1041,6 +1053,10 @@ ColumnLayout {
                 {
                     text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Maximized or full-screen windows"),
                     value: Enum.PauseMode.MaximizedOrFullScreen
+                },
+                {
+                    text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Full-screen windows"),
+                    value: Enum.PauseMode.Fullscreen
                 },
                 {
                     text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Active window"),
