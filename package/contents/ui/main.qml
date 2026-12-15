@@ -89,6 +89,9 @@ WallpaperItem {
         case Enum.PauseMode.MaximizedOrFullScreen:
             pause = windowModel.maximizedExists || windowModel.fullscreenExists;
             break;
+        case Enum.PauseMode.Fullscreen:
+            pause = windowModel.fullscreenExists;
+            break;
         case Enum.PauseMode.ActiveWindowPresent:
             pause = windowModel.activeExists;
             break;
@@ -111,6 +114,9 @@ WallpaperItem {
         switch (main.configuration.BlurMode) {
         case Enum.BlurMode.MaximizedOrFullScreen:
             blur = windowModel.maximizedExists;
+            break;
+        case Enum.BlurMode.Fullscreen:
+            blur = windowModel.fullscreenExists;
             break;
         case Enum.BlurMode.ActiveWindowPresent:
             blur = windowModel.activeExists;
@@ -184,6 +190,9 @@ WallpaperItem {
         case Enum.MuteMode.MaximizedOrFullScreen:
             mute = windowModel.maximizedExists;
             break;
+        case Enum.MuteMode.Fullscreen:
+            mute = windowModel.fullscreenExists;
+            break;
         case Enum.MuteMode.ActiveWindowPresent:
             mute = windowModel.activeExists;
             break;
@@ -214,6 +223,9 @@ WallpaperItem {
         switch (main.configuration.AlternativePlaybackRateMode) {
         case Enum.PauseMode.MaximizedOrFullScreen:
             r = windowModel.maximizedExists;
+            break;
+        case Enum.PauseMode.Fullscreen:
+            r = windowModel.fullscreenExists;
             break;
         case Enum.PauseMode.ActiveWindowPresent:
             r = windowModel.activeExists;
