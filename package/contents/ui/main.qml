@@ -113,7 +113,7 @@ WallpaperItem {
         let blur = false;
         switch (main.configuration.BlurMode) {
         case Enum.BlurMode.MaximizedOrFullScreen:
-            blur = windowModel.maximizedExists;
+            blur = windowModel.maximizedExists || windowModel.fullscreenExists;
             break;
         case Enum.BlurMode.Fullscreen:
             blur = windowModel.fullscreenExists;
@@ -188,7 +188,7 @@ WallpaperItem {
         let mute = false;
         switch (main.configuration.MuteMode) {
         case Enum.MuteMode.MaximizedOrFullScreen:
-            mute = windowModel.maximizedExists;
+            mute = windowModel.maximizedExists || windowModel.fullscreenExists;
             break;
         case Enum.MuteMode.Fullscreen:
             mute = windowModel.fullscreenExists;
@@ -222,7 +222,7 @@ WallpaperItem {
         let r = false;
         switch (main.configuration.AlternativePlaybackRateMode) {
         case Enum.PauseMode.MaximizedOrFullScreen:
-            r = windowModel.maximizedExists;
+            r = windowModel.maximizedExists || windowModel.fullscreenExists;
             break;
         case Enum.PauseMode.Fullscreen:
             r = windowModel.fullscreenExists;
