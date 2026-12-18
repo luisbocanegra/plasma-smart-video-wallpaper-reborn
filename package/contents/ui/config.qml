@@ -1391,7 +1391,7 @@ ColumnLayout {
                     },
                     {
                         label: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "CUDA"),
-                        description: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "NVIDIA and older AMD only"),
+                        description: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "NVIDIA only"),
                         value: "cuda"
                     },
                     {
@@ -1412,7 +1412,8 @@ ColumnLayout {
                     {
                         label: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Vulkan"),
                         description: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "NVIDIA, Intel and AMD, needs GPU and driver support"),
-                        value: "vulkan" }
+                        value: "vulkan"
+                    }
                 ]
                 // qmlformat on
                 onActivated: {
