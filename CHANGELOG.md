@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.18.0](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/compare/v2.17.0...v2.18.0) (2026-12-19)
+
+
+### Features
+
+* add 'Full-screen window' option to pause, mute, blur and altrate modes ([d1fb2ed](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/commit/d1fb2ed3af27bf3d0a448ea19983557da680a8a2))
+* allow software video decoding for the FFmpeg media backend ([fe6e07b](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/commit/fe6e07b7111db14497cda6eb91c4e3c5ec368344)), closes [#342](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/issues/342)
+
+
+### Bug Fixes
+
+* 'maximized or fullscreen' not checking fullscreen in some places ([1aedf56](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/commit/1aedf56fafd3933a87ed2fbe4725cbc71cdcc954))
+* cuda hardware acceleration backend is for NVIDIA GPUs only ([1d7a158](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/commit/1d7a158a9ff1cf0e839fb45377130d46ff4d4f3a))
+* stop gdbus monitor when the signal script exits ([80eef9b](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/commit/80eef9b3639f46124d5026ac17a74e04b948a0a2))
+* video preview only plays one video ([69386b6](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/commit/69386b68831285e4821d5cce4bae915d5bb67cde))
+
 ## [2.17.0](https://github.com/luisbocanegra/plasma-smart-video-wallpaper-reborn/compare/v2.16.0...v2.17.0) (2026-11-06)
 
 
