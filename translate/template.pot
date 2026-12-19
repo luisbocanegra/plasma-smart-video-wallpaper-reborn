@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: luisbocanegra.smart.video.wallpaper.reborn\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 00:52+0000\n"
+"POT-Creation-Date: 2026-12-19 00:01+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -153,102 +153,108 @@ msgstr ""
 msgid "More projects"
 msgstr ""
 
-#: package/contents/ui/config.qml:115 package/contents/ui/config.qml:156
-#: package/contents/ui/config.qml:651 package/contents/ui/config.qml:876
-#: package/contents/ui/config.qml:1054
+#: package/contents/ui/config.qml:115 package/contents/ui/config.qml:160
+#: package/contents/ui/config.qml:659 package/contents/ui/config.qml:888
+#: package/contents/ui/config.qml:1070
 #, kde-format
 msgid "Never"
 msgstr ""
 
-#: package/contents/ui/config.qml:119 package/contents/ui/config.qml:152
+#: package/contents/ui/config.qml:119 package/contents/ui/config.qml:156
 #, kde-format
 msgid "Always"
 msgstr ""
 
-#: package/contents/ui/config.qml:126 package/contents/ui/config.qml:163
-#: package/contents/ui/config.qml:864 package/contents/ui/config.qml:1042
+#: package/contents/ui/config.qml:126 package/contents/ui/config.qml:167
+#: package/contents/ui/config.qml:872 package/contents/ui/config.qml:1054
 #, kde-format
 msgid "Maximized or full-screen windows"
 msgstr ""
 
-#: package/contents/ui/config.qml:130 package/contents/ui/config.qml:167
-#: package/contents/ui/config.qml:868 package/contents/ui/config.qml:1046
+#: package/contents/ui/config.qml:130 package/contents/ui/config.qml:171
+#: package/contents/ui/config.qml:876 package/contents/ui/config.qml:1058
+#, kde-format
+msgid "Full-screen windows"
+msgstr ""
+
+#: package/contents/ui/config.qml:134 package/contents/ui/config.qml:175
+#: package/contents/ui/config.qml:880 package/contents/ui/config.qml:1062
 #, kde-format
 msgid "Active window"
 msgstr ""
 
-#: package/contents/ui/config.qml:134 package/contents/ui/config.qml:171
-#: package/contents/ui/config.qml:872 package/contents/ui/config.qml:1050
+#: package/contents/ui/config.qml:138 package/contents/ui/config.qml:179
+#: package/contents/ui/config.qml:884 package/contents/ui/config.qml:1066
 #, kde-format
 msgid "At least one window is visible"
 msgstr ""
 
-#: package/contents/ui/config.qml:148
+#: package/contents/ui/config.qml:152
 #, kde-format
 msgid "Video is paused"
 msgstr ""
 
-#: package/contents/ui/config.qml:196
+#: package/contents/ui/config.qml:204
 #, kde-format
 msgid "Default"
 msgstr ""
 
-#: package/contents/ui/config.qml:302
+#: package/contents/ui/config.qml:310
 #, kde-format
 msgid "Version:"
 msgstr ""
 
-#: package/contents/ui/config.qml:308
+#: package/contents/ui/config.qml:316
 #, kde-format
 msgid "Warning"
 msgstr ""
 
-#: package/contents/ui/config.qml:311
+#: package/contents/ui/config.qml:319
 #, kde-format
 msgid "Click to show"
 msgstr ""
 
-#: package/contents/ui/config.qml:342 package/contents/ui/config.qml:1661
+#: package/contents/ui/config.qml:350 package/contents/ui/config.qml:1690
 #, kde-format
 msgid "Videos"
 msgstr ""
 
-#: package/contents/ui/config.qml:347
+#: package/contents/ui/config.qml:355
 #, kde-format
 msgid "Playback"
 msgstr ""
 
-#: package/contents/ui/config.qml:352
+#: package/contents/ui/config.qml:360
 #, kde-format
 msgid "Desktop Effects"
 msgstr ""
 
-#: package/contents/ui/config.qml:357
+#: package/contents/ui/config.qml:365
 #, kde-format
 msgid "Advanced"
 msgstr ""
 
-#: package/contents/ui/config.qml:362
+#: package/contents/ui/config.qml:370
 #, kde-format
 msgid "Donate"
 msgstr ""
 
-#: package/contents/ui/config.qml:375
+#: package/contents/ui/config.qml:383
 #, kde-format
 msgid "Enable debug:"
 msgstr ""
 
-#: package/contents/ui/config.qml:376
+#: package/contents/ui/config.qml:384
 #, kde-format
 msgid "Show information overlay and print debug messages to the system log"
 msgstr ""
 
-#: package/contents/ui/config.qml:384
+#: package/contents/ui/config.qml:392
 #, kde-format
 msgid "Videos are loaded in RAM, bigger files will use more system resources!"
 msgstr ""
 
-#: package/contents/ui/config.qml:391
+#: package/contents/ui/config.qml:399
 #, kde-format
 msgid ""
 "Crashes/Black screen? Try changing the Qt Media Backend to gstreamer.<br>To "
@@ -258,126 +264,126 @@ msgid ""
 "appletsrc $HOME/.config/kscreenlockerrc</code></strong>"
 msgstr ""
 
-#: package/contents/ui/config.qml:396
+#: package/contents/ui/config.qml:404
 #, kde-format
 msgid "Qt Media backend instructions"
 msgstr ""
 
-#: package/contents/ui/config.qml:406
+#: package/contents/ui/config.qml:414
 #, kde-format
 msgid ""
 "Make sure to enable Hardware video acceleration in your system to reduce CPU/"
 "GPU usage when videos are playing."
 msgstr ""
 
-#: package/contents/ui/config.qml:411
+#: package/contents/ui/config.qml:419
 #, kde-format
 msgid "Learn how"
 msgstr ""
 
-#: package/contents/ui/config.qml:421
+#: package/contents/ui/config.qml:429
 #, kde-format
 msgid "Hardware Video Decoding "
 msgstr ""
 
-#: package/contents/ui/config.qml:426
+#: package/contents/ui/config.qml:434
 #, kde-format
 msgid "Positioning:"
 msgstr ""
 
-#: package/contents/ui/config.qml:432
+#: package/contents/ui/config.qml:440
 #, kde-format
 msgid "Stretch"
 msgstr ""
 
-#: package/contents/ui/config.qml:436
+#: package/contents/ui/config.qml:444
 #, kde-format
 msgid "Keep Proportions"
 msgstr ""
 
-#: package/contents/ui/config.qml:440
+#: package/contents/ui/config.qml:448
 #, kde-format
 msgid "Scaled and Cropped"
 msgstr ""
 
-#: package/contents/ui/config.qml:454
+#: package/contents/ui/config.qml:462
 #, kde-format
 msgid "Day-night switch:"
 msgstr ""
 
-#: package/contents/ui/config.qml:462 package/contents/ui/config.qml:1726
+#: package/contents/ui/config.qml:470 package/contents/ui/config.qml:1755
 #, kde-format
 msgid "Disabled"
 msgstr ""
 
-#: package/contents/ui/config.qml:464
+#: package/contents/ui/config.qml:472
 #, kde-format
 msgid "All videos will be played"
 msgstr ""
 
-#: package/contents/ui/config.qml:467
+#: package/contents/ui/config.qml:475
 #, kde-format
 msgid "Plasma style"
 msgstr ""
 
-#: package/contents/ui/config.qml:469
+#: package/contents/ui/config.qml:477
 #, kde-format
 msgid "Current Plasma style's color scheme (light/dark)"
 msgstr ""
 
-#: package/contents/ui/config.qml:472
+#: package/contents/ui/config.qml:480
 #, kde-format
 msgid "Custom times"
 msgstr ""
 
-#: package/contents/ui/config.qml:474
+#: package/contents/ui/config.qml:482
 #, kde-format
 msgid "Set custom sunrise/sunset times"
 msgstr ""
 
-#: package/contents/ui/config.qml:477
+#: package/contents/ui/config.qml:485
 #, kde-format
 msgid "Day-night cycle"
 msgstr ""
 
-#: package/contents/ui/config.qml:479
+#: package/contents/ui/config.qml:487
 #, kde-format
 msgid "Use KDE's Day-Night Cycle service"
 msgstr ""
 
-#: package/contents/ui/config.qml:482
+#: package/contents/ui/config.qml:490
 #, kde-format
 msgid "Always day"
 msgstr ""
 
-#: package/contents/ui/config.qml:484
+#: package/contents/ui/config.qml:492
 #, kde-format
 msgid "Only play videos set to the day phase"
 msgstr ""
 
-#: package/contents/ui/config.qml:487
+#: package/contents/ui/config.qml:495
 #, kde-format
 msgid "Always night"
 msgstr ""
 
-#: package/contents/ui/config.qml:489
+#: package/contents/ui/config.qml:497
 #, kde-format
 msgid "Only play videos set to the night phase"
 msgstr ""
 
-#: package/contents/ui/config.qml:523
+#: package/contents/ui/config.qml:531
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
 msgstr ""
 
-#: package/contents/ui/config.qml:530
+#: package/contents/ui/config.qml:538
 #, kde-format
 msgctxt "@action:button Configure custom day-night times"
 msgid "Configure"
 msgstr ""
 
-#: package/contents/ui/config.qml:542
+#: package/contents/ui/config.qml:550
 #, kde-format
 msgid ""
 "⚠ The C++ plugin is not available, this feature will not work. Switch to the "
@@ -385,76 +391,76 @@ msgid ""
 "build the plugin from source. See <a href='%1'>install instructions</a>."
 msgstr ""
 
-#: package/contents/ui/config.qml:551
+#: package/contents/ui/config.qml:559
 #, kde-format
 msgid "Sunrise:"
 msgstr ""
 
-#: package/contents/ui/config.qml:556
+#: package/contents/ui/config.qml:564
 #, kde-format
 msgid "Sunset:"
 msgstr ""
 
-#: package/contents/ui/config.qml:562
+#: package/contents/ui/config.qml:570
 #, kde-format
 msgid "Transition duration:"
 msgstr ""
 
-#: package/contents/ui/config.qml:574 package/contents/ui/config.qml:713
+#: package/contents/ui/config.qml:582 package/contents/ui/config.qml:721
 #, kde-format
 msgid "%1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] ""
 msgstr[1] ""
 
-#: package/contents/ui/config.qml:588
+#: package/contents/ui/config.qml:596
 #, kde-format
 msgid "Background:"
 msgstr ""
 
-#: package/contents/ui/config.qml:591
+#: package/contents/ui/config.qml:599
 #, kde-format
 msgid "Blur"
 msgstr ""
 
-#: package/contents/ui/config.qml:609
+#: package/contents/ui/config.qml:617
 #, kde-format
 msgid "radius: %1px"
 msgstr ""
 
-#: package/contents/ui/config.qml:618 package/contents/ui/config.qml:1001
+#: package/contents/ui/config.qml:626 package/contents/ui/config.qml:1013
 #, kde-format
 msgid ""
 "Quality of the blur is reduced if value exceeds 64. Higher values may cause "
 "the blur to stop working!"
 msgstr ""
 
-#: package/contents/ui/config.qml:632
+#: package/contents/ui/config.qml:640
 #, kde-format
 msgid "Solid color"
 msgstr ""
 
-#: package/contents/ui/config.qml:638
+#: package/contents/ui/config.qml:646
 #, kde-format
 msgid "Select Background Color"
 msgstr ""
 
-#: package/contents/ui/config.qml:646
+#: package/contents/ui/config.qml:654
 #, kde-format
 msgid "Change Wallpaper:"
 msgstr ""
 
-#: package/contents/ui/config.qml:655
+#: package/contents/ui/config.qml:663
 #, kde-format
 msgid "Slideshow"
 msgstr ""
 
-#: package/contents/ui/config.qml:659
+#: package/contents/ui/config.qml:667
 #, kde-format
 msgid "On a Timer"
 msgstr ""
 
-#: package/contents/ui/config.qml:671
+#: package/contents/ui/config.qml:679
 #, kde-format
 msgid ""
 "Automatically play the next video using the selected strategy. You can also "
@@ -462,111 +468,111 @@ msgid ""
 "Desktop right click menu."
 msgstr ""
 
-#: package/contents/ui/config.qml:692
+#: package/contents/ui/config.qml:700
 #, kde-format
 msgid "%1 hour"
 msgid_plural "%1 hours"
 msgstr[0] ""
 msgstr[1] ""
 
-#: package/contents/ui/config.qml:734
+#: package/contents/ui/config.qml:742
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] ""
 msgstr[1] ""
 
-#: package/contents/ui/config.qml:744
+#: package/contents/ui/config.qml:752
 #, kde-format
 msgid "Random order:"
 msgstr ""
 
-#: package/contents/ui/config.qml:750
+#: package/contents/ui/config.qml:758
 #, kde-format
 msgid "Resume last video on startup:"
 msgstr ""
 
-#: package/contents/ui/config.qml:755 package/contents/ui/config.qml:1070
+#: package/contents/ui/config.qml:763 package/contents/ui/config.qml:1086
 #, kde-format
 msgid "Speed:"
 msgstr ""
 
-#: package/contents/ui/config.qml:776 package/contents/ui/config.qml:940
-#: package/contents/ui/config.qml:1090
+#: package/contents/ui/config.qml:784 package/contents/ui/config.qml:952
+#: package/contents/ui/config.qml:1106
 #, kde-format
 msgid "Reset to default"
 msgstr ""
 
-#: package/contents/ui/config.qml:782
+#: package/contents/ui/config.qml:790
 #, kde-format
 msgid "Crossfade (Beta):"
 msgstr ""
 
-#: package/contents/ui/config.qml:788
+#: package/contents/ui/config.qml:796
 #, kde-format
 msgid "Duration:"
 msgstr ""
 
-#: package/contents/ui/config.qml:806 package/contents/ui/config.qml:841
+#: package/contents/ui/config.qml:814 package/contents/ui/config.qml:849
 #, kde-format
 msgid "%1ms"
 msgstr ""
 
-#: package/contents/ui/config.qml:814
+#: package/contents/ui/config.qml:822
 #, kde-format
 msgid ""
 "Adds a smooth transition between videos. <strong>Uses additional Memory and "
 "may cause playback isues when enabled.</strong>"
 msgstr ""
 
-#: package/contents/ui/config.qml:825
+#: package/contents/ui/config.qml:833
 #, kde-format
 msgid "Load ahead time:"
 msgstr ""
 
-#: package/contents/ui/config.qml:848
+#: package/contents/ui/config.qml:856
 #, kde-format
 msgid ""
 "Loads the next video before the current one finishes to prevent blank frames "
 "between videos. Increase this value if you still see them."
 msgstr ""
 
-#: package/contents/ui/config.qml:854
+#: package/contents/ui/config.qml:862
 #, kde-format
 msgid "Filter windows:"
 msgstr ""
 
-#: package/contents/ui/config.qml:855
+#: package/contents/ui/config.qml:863
 #, kde-format
 msgid "This screen only"
 msgstr ""
 
-#: package/contents/ui/config.qml:861
+#: package/contents/ui/config.qml:869
 #, kde-format
 msgid "Pause:"
 msgstr ""
 
-#: package/contents/ui/config.qml:891
+#: package/contents/ui/config.qml:903
 #, kde-format
 msgid "Mute:"
 msgstr ""
 
-#: package/contents/ui/config.qml:905
+#: package/contents/ui/config.qml:917
 #, kde-format
 msgid "Audio device:"
 msgstr ""
 
-#: package/contents/ui/config.qml:924
+#: package/contents/ui/config.qml:936
 #, kde-format
 msgid "Volume:"
 msgstr ""
 
-#: package/contents/ui/config.qml:948
+#: package/contents/ui/config.qml:960
 #, kde-format
 msgid "Audio fade in/out (seconds):"
 msgstr ""
 
-#: package/contents/ui/config.qml:956
+#: package/contents/ui/config.qml:968
 #, kde-format
 msgid ""
 "Gradually increase and decrease the volume at the beginning and end of "
@@ -575,145 +581,145 @@ msgid ""
 "in/out."
 msgstr ""
 
-#: package/contents/ui/config.qml:962
+#: package/contents/ui/config.qml:974
 #, kde-format
 msgid "Blur:"
 msgstr ""
 
-#: package/contents/ui/config.qml:976
+#: package/contents/ui/config.qml:988
 #, kde-format
 msgid "Radius:"
 msgstr ""
 
-#: package/contents/ui/config.qml:992
+#: package/contents/ui/config.qml:1004
 #, kde-format
 msgid "%1px"
 msgstr ""
 
-#: package/contents/ui/config.qml:1011
+#: package/contents/ui/config.qml:1023
 #, kde-format
 msgid "Animation duration:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1029
+#: package/contents/ui/config.qml:1041
 #, kde-format
 msgctxt "animation duration"
 msgid "%1ms"
 msgstr ""
 
-#: package/contents/ui/config.qml:1039
+#: package/contents/ui/config.qml:1051
 #, kde-format
 msgid "Alternative speed:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1096
+#: package/contents/ui/config.qml:1112
 #, kde-format
 msgid "On battery below:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1112
+#: package/contents/ui/config.qml:1128
 #, kde-format
 msgctxt "battery level e.g 10%"
 msgid "%1%"
 msgstr ""
 
-#: package/contents/ui/config.qml:1120
+#: package/contents/ui/config.qml:1136
 #, kde-format
 msgid "Pause video"
 msgstr ""
 
-#: package/contents/ui/config.qml:1125
+#: package/contents/ui/config.qml:1141
 #, kde-format
 msgid "Disable blur"
 msgstr ""
 
-#: package/contents/ui/config.qml:1131
+#: package/contents/ui/config.qml:1147
 #, kde-format
 msgid "Pause on screen off:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1136
+#: package/contents/ui/config.qml:1152
 #, kde-format
 msgid "Screen state command:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1146
+#: package/contents/ui/config.qml:1162
 #, kde-format
 msgid ""
 "The command/script must return '0' (zero) or 'off' when the screen is off"
 msgstr ""
 
-#: package/contents/ui/config.qml:1160
+#: package/contents/ui/config.qml:1176
 #, kde-format
 msgid ""
 "Control how the Desktop Effects (e.g Overview or Peek at Desktop) affect the "
 "wallpaper when they become active. Comma separated names."
 msgstr ""
 
-#: package/contents/ui/config.qml:1170
+#: package/contents/ui/config.qml:1186
 #, kde-format
 msgid "Play in:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1178
+#: package/contents/ui/config.qml:1194
 #, kde-format
 msgid "Pause in:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1186
+#: package/contents/ui/config.qml:1202
 #, kde-format
 msgid "Show blur in:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1194
+#: package/contents/ui/config.qml:1210
 #, kde-format
 msgid "Hide blur in:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1202
+#: package/contents/ui/config.qml:1218
 #, kde-format
 msgid "Alternative speed in:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1208
+#: package/contents/ui/config.qml:1224
 #, kde-format
 msgid ""
 "Currently enabled and <u><strong><font color='%1'>active</font></strong></u> "
 "Desktop Effects:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1218
+#: package/contents/ui/config.qml:1234
 #, kde-format
 msgid "Select to copy"
 msgstr ""
 
-#: package/contents/ui/config.qml:1248
+#: package/contents/ui/config.qml:1264
 #, kde-format
 msgid ""
 "See <a href=\"%1\">Improve performance by enabling Hardware Video "
 "Acceleration</a> for how to enable and verify if it's working."
 msgstr ""
 
-#: package/contents/ui/config.qml:1255
+#: package/contents/ui/config.qml:1271
 #, kde-format
 msgid ""
 "Everything in this page will also affect other programs running inside "
 "Plasma, make sure video playback still works after changing any of this."
 msgstr ""
 
-#: package/contents/ui/config.qml:1264
+#: package/contents/ui/config.qml:1280
 #, kde-format
 msgid "A logout is needed to apply these changes!"
 msgstr ""
 
-#: package/contents/ui/config.qml:1272
+#: package/contents/ui/config.qml:1288
 #, kde-format
 msgid ""
 "In case of issues, you can delete <strong>%1</strong> and logout or reboot "
 "to undo all the changes."
 msgstr ""
 
-#: package/contents/ui/config.qml:1281
+#: package/contents/ui/config.qml:1297
 #, kde-format
 msgid ""
 "These settings only apply to the Desktop and Lock screen, for them to also "
@@ -723,57 +729,62 @@ msgid ""
 "strong>."
 msgstr ""
 
-#: package/contents/ui/config.qml:1289 package/contents/ui/config.qml:1924
+#: package/contents/ui/config.qml:1305 package/contents/ui/config.qml:1953
 #, kde-format
 msgid "Open containing folder"
 msgstr ""
 
-#: package/contents/ui/config.qml:1300
+#: package/contents/ui/config.qml:1316
 #, kde-format
-msgid "Pick one based on the GPUs in your system"
+msgid "Pick one based on the GPU(s) in your system"
 msgstr ""
 
-#: package/contents/ui/config.qml:1306
+#: package/contents/ui/config.qml:1322
 #, kde-format
 msgid ""
-"Intel only or paired with another vendor GPU:<br>- FFmpeg + VA-API "
-"acceleration backend + iHD VA-API driver<br>- FFmpeg + Quick Sync "
-"acceleration backend<br>- FFmpeg + Vulkan acceleration backend if Intel is "
-"the primary renderer or the other GPU does not support it"
+"Intel:<br>- FFmpeg + VA-API acceleration backend + iHD VA-API driver<br>- "
+"FFmpeg + Quick Sync acceleration backend<br>- FFmpeg + Vulkan acceleration "
+"backend if Intel is the primary renderer or the other GPU does not support it"
 msgstr ""
 
-#: package/contents/ui/config.qml:1312
+#: package/contents/ui/config.qml:1328
 #, kde-format
 msgid ""
-"AMD only or paired with another vendor GPU:<br>- FFmpeg + VA-API "
-"acceleration backend + radeonsi VA-API driver<br>- FFmpeg + Vulkan "
-"acceleration backend if AMD is the primary renderer or the other GPU does "
+"AMD:<br>- FFmpeg + VA-API acceleration backend + radeonsi VA-API driver<br>- "
+"FFmpeg + Vulkan acceleration backend if AMD is the primary renderer or the "
+"other GPU does not support it"
+msgstr ""
+
+#: package/contents/ui/config.qml:1334
+#, kde-format
+msgid ""
+"NVIDIA:<br>- FFmpeg + cuda acceleration backend<br>- FFmpeg + Vulkan "
+"acceleration backend if NVIDIA is the primary renderer or the other GPU does "
 "not support it"
-msgstr ""
-
-#: package/contents/ui/config.qml:1318
-#, kde-format
-msgid ""
-"NVIDIA only or paired with another vendor GPU:<br>- FFmpeg + cuda "
-"acceleration backend<br>- FFmpeg + Vulkan acceleration backend if NVIDIA is "
-"the primary renderer or the other GPU does not support it"
 msgstr ""
 
 #: package/contents/ui/config.qml:1340
 #, kde-format
+msgid ""
+"CPU (disables hardware acceleration):<br>- FFmpeg + software acceleration "
+"backend"
+msgstr ""
+
+#: package/contents/ui/config.qml:1362
+#, kde-format
 msgid "Media backend:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1343 package/contents/ui/config.qml:1371
-#: package/contents/ui/config.qml:1388 package/contents/ui/config.qml:1449
-#: package/contents/ui/config.qml:1460 package/contents/ui/config.qml:1478
+#: package/contents/ui/config.qml:1365 package/contents/ui/config.qml:1393
+#: package/contents/ui/config.qml:1411 package/contents/ui/config.qml:1478
 #: package/contents/ui/config.qml:1489 package/contents/ui/config.qml:1507
-#: package/contents/ui/config.qml:1543
+#: package/contents/ui/config.qml:1518 package/contents/ui/config.qml:1536
+#: package/contents/ui/config.qml:1572
 #, kde-format
 msgid "System default"
 msgstr ""
 
-#: package/contents/ui/config.qml:1349
+#: package/contents/ui/config.qml:1371
 #, kde-format
 msgid ""
 "By default Qt will use the FFmpeg backend, if it causes playback issues in "
@@ -783,72 +794,84 @@ msgid ""
 "strong>"
 msgstr ""
 
-#: package/contents/ui/config.qml:1371 package/contents/ui/config.qml:1449
+#: package/contents/ui/config.qml:1393 package/contents/ui/config.qml:1478
 #, kde-format
 msgid "Current value:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1379
+#: package/contents/ui/config.qml:1401
 #, kde-format
 msgid "Hardware acceleration backend:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1389
+#: package/contents/ui/config.qml:1412
 #, kde-format
 msgid "Let the system decide"
 msgstr ""
 
-#: package/contents/ui/config.qml:1393
+#: package/contents/ui/config.qml:1416
 #, kde-format
 msgid "CUDA"
 msgstr ""
 
-#: package/contents/ui/config.qml:1394
+#: package/contents/ui/config.qml:1417
 #, kde-format
-msgid "NVIDIA and older AMD only"
+msgid "NVIDIA only"
 msgstr ""
 
-#: package/contents/ui/config.qml:1398
+#: package/contents/ui/config.qml:1421
 #, kde-format
 msgid "Quick Sink Video"
 msgstr ""
 
-#: package/contents/ui/config.qml:1399
+#: package/contents/ui/config.qml:1422
 #, kde-format
 msgid "Intel only"
 msgstr ""
 
-#: package/contents/ui/config.qml:1403
+#: package/contents/ui/config.qml:1426
 #, kde-format
 msgid "Video Acceleration API (VA-API)"
 msgstr ""
 
-#: package/contents/ui/config.qml:1404
+#: package/contents/ui/config.qml:1427
 #, kde-format
 msgid "Intel, AMD and NVIDIA with nvidia-vaapi-driver"
 msgstr ""
 
-#: package/contents/ui/config.qml:1408
+#: package/contents/ui/config.qml:1431
 #, kde-format
 msgid "VDPAU"
 msgstr ""
 
-#: package/contents/ui/config.qml:1409
+#: package/contents/ui/config.qml:1432
 #, kde-format
 msgid "Legacy, NVIDIA only"
 msgstr ""
 
-#: package/contents/ui/config.qml:1413
+#: package/contents/ui/config.qml:1436
 #, kde-format
 msgid "Vulkan"
 msgstr ""
 
-#: package/contents/ui/config.qml:1414
+#: package/contents/ui/config.qml:1437
 #, kde-format
 msgid "NVIDIA, Intel and AMD, needs GPU and driver support"
 msgstr ""
 
-#: package/contents/ui/config.qml:1443
+#: package/contents/ui/config.qml:1441
+#, kde-format
+msgid "Software"
+msgstr ""
+
+#: package/contents/ui/config.qml:1442
+#, kde-format
+msgid ""
+"Uses the CPU for decoding. Improves format compatibility and uses less VRAM, "
+"but increases CPU usage"
+msgstr ""
+
+#: package/contents/ui/config.qml:1472
 #, kde-format
 msgid ""
 "You can use this to force a specific gpu, for example by setting "
@@ -858,40 +881,40 @@ msgid ""
 "on GitHub or ping me on the Discord server if you need help."
 msgstr ""
 
-#: package/contents/ui/config.qml:1457
+#: package/contents/ui/config.qml:1486
 #, kde-format
 msgid "VA-API driver:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1472
+#: package/contents/ui/config.qml:1501
 #, kde-format
 msgid ""
 "Select the VA-API driver to use. See the link at the top of this section for "
 "the required system packages."
 msgstr ""
 
-#: package/contents/ui/config.qml:1478 package/contents/ui/config.qml:1507
-#: package/contents/ui/config.qml:1543
+#: package/contents/ui/config.qml:1507 package/contents/ui/config.qml:1536
+#: package/contents/ui/config.qml:1572
 #, kde-format
 msgid "Current value: "
 msgstr ""
 
-#: package/contents/ui/config.qml:1486
+#: package/contents/ui/config.qml:1515
 #, kde-format
 msgid "VDPAU driver:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1501
+#: package/contents/ui/config.qml:1530
 #, kde-format
 msgid "NVIDIA (and older AMD) not recommended or supported on modern hardware"
 msgstr ""
 
-#: package/contents/ui/config.qml:1515
+#: package/contents/ui/config.qml:1544
 #, kde-format
 msgid "Disable hardware textures conversion:"
 msgstr ""
 
-#: package/contents/ui/config.qml:1532
+#: package/contents/ui/config.qml:1561
 #, kde-format
 msgid ""
 "GPU-based conversion for decoded and rendered video frames can significantly "
@@ -901,103 +924,103 @@ msgid ""
 "error code 12300</code><br><code>vaExportSurfaceHandle failed</code>"
 msgstr ""
 
-#: package/contents/ui/config.qml:1643
+#: package/contents/ui/config.qml:1672
 #, kde-format
 msgid ""
 "No items found \n"
 " add or drop some files"
 msgstr ""
 
-#: package/contents/ui/config.qml:1664
+#: package/contents/ui/config.qml:1693
 #, kde-format
 msgid "Actions…"
 msgstr ""
 
-#: package/contents/ui/config.qml:1670
+#: package/contents/ui/config.qml:1699
 #, kde-format
 msgid "Disable all"
 msgstr ""
 
-#: package/contents/ui/config.qml:1675
+#: package/contents/ui/config.qml:1704
 #, kde-format
 msgid "Enable all"
 msgstr ""
 
-#: package/contents/ui/config.qml:1680
+#: package/contents/ui/config.qml:1709
 #, kde-format
 msgid "Swap enabled state"
 msgstr ""
 
-#: package/contents/ui/config.qml:1685
+#: package/contents/ui/config.qml:1714
 #, kde-format
 msgid "Remove all"
 msgstr ""
 
-#: package/contents/ui/config.qml:1688
+#: package/contents/ui/config.qml:1717
 #, kde-format
 msgid "Remove all media?"
 msgstr ""
 
-#: package/contents/ui/config.qml:1698
+#: package/contents/ui/config.qml:1727
 #, kde-format
 msgid "Pick a file…"
 msgstr ""
 
-#: package/contents/ui/config.qml:1703
+#: package/contents/ui/config.qml:1732
 #, kde-format
 msgid "Enter path or url"
 msgstr ""
 
-#: package/contents/ui/config.qml:1722
+#: package/contents/ui/config.qml:1751
 #, kde-format
 msgid "Night"
 msgstr ""
 
-#: package/contents/ui/config.qml:1723
+#: package/contents/ui/config.qml:1752
 #, kde-format
 msgid "Sunrise"
 msgstr ""
 
-#: package/contents/ui/config.qml:1724
+#: package/contents/ui/config.qml:1753
 #, kde-format
 msgid "Day"
 msgstr ""
 
-#: package/contents/ui/config.qml:1725
+#: package/contents/ui/config.qml:1754
 #, kde-format
 msgid "Sunset"
 msgstr ""
 
-#: package/contents/ui/config.qml:1766
+#: package/contents/ui/config.qml:1795
 #, kde-format
 msgid "Preview"
 msgstr ""
 
-#: package/contents/ui/config.qml:1779
+#: package/contents/ui/config.qml:1808
 #, kde-format
 msgid "Whether or not this video will be played"
 msgstr ""
 
-#: package/contents/ui/config.qml:1799
+#: package/contents/ui/config.qml:1828
 #, kde-format
 msgid "Local file or static url"
 msgstr ""
 
-#: package/contents/ui/config.qml:1830
+#: package/contents/ui/config.qml:1859
 #, kde-format
 msgid ""
 "Playback speed for this video. Minimum accepted is 0.01, set to 0.0 to "
 "ignore this setting."
 msgstr ""
 
-#: package/contents/ui/config.qml:1847
+#: package/contents/ui/config.qml:1876
 #, kde-format
 msgid ""
 "Alternative playback speed for this video. Minimum accepted is 0.01, set to "
 "0.0 to ignore this setting."
 msgstr ""
 
-#: package/contents/ui/config.qml:1873
+#: package/contents/ui/config.qml:1902
 #, kde-format
 msgid ""
 "Phase of the day at which this video will play. If set to <strong>Disabled</"
@@ -1005,7 +1028,7 @@ msgid ""
 "<strong>%1</strong>"
 msgstr ""
 
-#: package/contents/ui/config.qml:1888
+#: package/contents/ui/config.qml:1917
 #, kde-format
 msgid ""
 "If enabled the video will repeat instead of playing the next one.<br>Use "
@@ -1013,87 +1036,87 @@ msgid ""
 "next video in the list."
 msgstr ""
 
-#: package/contents/ui/config.qml:1902
+#: package/contents/ui/config.qml:1931
 #, kde-format
 msgid "Pick a file"
 msgstr ""
 
-#: package/contents/ui/config.qml:1912
+#: package/contents/ui/config.qml:1941
 #, kde-format
 msgid "More actions"
 msgstr ""
 
-#: package/contents/ui/config.qml:1917
+#: package/contents/ui/config.qml:1946
 #, kde-format
 msgid "Open in default application…"
 msgstr ""
 
-#: package/contents/ui/config.qml:1932
+#: package/contents/ui/config.qml:1961
 #, kde-format
 msgid "Play this file only (disable all others)"
 msgstr ""
 
-#: package/contents/ui/config.qml:1942
+#: package/contents/ui/config.qml:1971
 #, kde-format
 msgid "Remove media?"
 msgstr ""
 
-#: package/contents/ui/config.qml:1953
+#: package/contents/ui/config.qml:1982
 #, kde-format
 msgid "Remove from list"
 msgstr ""
 
-#: package/contents/ui/config.qml:2014
+#: package/contents/ui/config.qml:2045
 #, kde-format
 msgid "Pick a video file"
 msgstr ""
 
-#: package/contents/ui/config.qml:2015
+#: package/contents/ui/config.qml:2046
 #, kde-format
 msgid "All files"
 msgstr ""
 
-#: package/contents/ui/config.qml:2015
+#: package/contents/ui/config.qml:2046
 #, kde-format
 msgid "Video files"
 msgstr ""
 
-#: package/contents/ui/main.qml:385
+#: package/contents/ui/main.qml:397
 #, kde-format
 msgid "No video source \n"
 msgstr ""
 
-#: package/contents/ui/main.qml:610
+#: package/contents/ui/main.qml:622
 #, kde-format
 msgid "Next Video"
 msgstr ""
 
-#: package/contents/ui/main.qml:620
+#: package/contents/ui/main.qml:632
 #, kde-format
 msgid "Pause"
 msgstr ""
 
-#: package/contents/ui/main.qml:620
+#: package/contents/ui/main.qml:632
 #, kde-format
 msgid "Play"
 msgstr ""
 
-#: package/contents/ui/main.qml:622
+#: package/contents/ui/main.qml:634
 #, kde-format
 msgid "Default Playback"
 msgstr ""
 
-#: package/contents/ui/main.qml:644
+#: package/contents/ui/main.qml:656
 #, kde-format
 msgid "Mute"
 msgstr ""
 
-#: package/contents/ui/main.qml:644
+#: package/contents/ui/main.qml:656
 #, kde-format
 msgid "Unmute"
 msgstr ""
 
-#: package/contents/ui/main.qml:646
+#: package/contents/ui/main.qml:658
 #, kde-format
 msgid "Default Muting"
 msgstr ""
