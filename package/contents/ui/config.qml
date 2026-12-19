@@ -1313,25 +1313,31 @@ ColumnLayout {
 
             Kirigami.Heading {
                 visible: root.currentTab === 3
-                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Pick one based on the GPUs in your system")
+                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Pick one based on the GPU(s) in your system")
                 Layout.preferredWidth: 650
                 wrapMode: Label.WordWrap
             }
             Kirigami.SelectableLabel {
                 visible: root.currentTab === 3
-                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Intel only or paired with another vendor GPU:<br>- FFmpeg + VA-API acceleration backend + iHD VA-API driver<br>- FFmpeg + Quick Sync acceleration backend<br>- FFmpeg + Vulkan acceleration backend if Intel is the primary renderer or the other GPU does not support it")
+                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Intel:<br>- FFmpeg + VA-API acceleration backend + iHD VA-API driver<br>- FFmpeg + Quick Sync acceleration backend<br>- FFmpeg + Vulkan acceleration backend if Intel is the primary renderer or the other GPU does not support it")
                 Layout.preferredWidth: 650
                 wrapMode: Label.WordWrap
             }
             Kirigami.SelectableLabel {
                 visible: root.currentTab === 3
-                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "AMD only or paired with another vendor GPU:<br>- FFmpeg + VA-API acceleration backend + radeonsi VA-API driver<br>- FFmpeg + Vulkan acceleration backend if AMD is the primary renderer or the other GPU does not support it")
+                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "AMD:<br>- FFmpeg + VA-API acceleration backend + radeonsi VA-API driver<br>- FFmpeg + Vulkan acceleration backend if AMD is the primary renderer or the other GPU does not support it")
                 Layout.preferredWidth: 650
                 wrapMode: Label.WordWrap
             }
             Kirigami.SelectableLabel {
                 visible: root.currentTab === 3
-                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "NVIDIA only or paired with another vendor GPU:<br>- FFmpeg + cuda acceleration backend<br>- FFmpeg + Vulkan acceleration backend if NVIDIA is the primary renderer or the other GPU does not support it")
+                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "NVIDIA:<br>- FFmpeg + cuda acceleration backend<br>- FFmpeg + Vulkan acceleration backend if NVIDIA is the primary renderer or the other GPU does not support it")
+                Layout.preferredWidth: 650
+                wrapMode: Label.WordWrap
+            }
+            Kirigami.SelectableLabel {
+                visible: root.currentTab === 3
+                text: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "CPU (disables hardware acceleration):<br>- FFmpeg + software acceleration backend")
                 Layout.preferredWidth: 650
                 wrapMode: Label.WordWrap
             }
@@ -1396,6 +1402,7 @@ ColumnLayout {
             visible: root.currentTab === 3
             ComboBox {
                 enabled: root.qtMEdiaBackendOverride !== "gstreamer" && root.qtMEdiaBackend !== "gstreamer"
+                popup.width: width
                 textRole: "label"
                 valueRole: "value"
                 // qmlformat off
@@ -1429,6 +1436,11 @@ ColumnLayout {
                         label: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Vulkan"),
                         description: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "NVIDIA, Intel and AMD, needs GPU and driver support"),
                         value: "vulkan"
+                    },
+                    {
+                        label: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Software"),
+                        description: i18nd("plasma_wallpaper_luisbocanegra.smart.video.wallpaper.reborn", "Uses the CPU for decoding. Improves format compatibility and uses less VRAM, but increases CPU usage"),
+                        value: ","
                     }
                 ]
                 // qmlformat on
