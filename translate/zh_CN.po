@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: luisbocanegra.smart.video.wallpaper.reborn\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 00:52+0000\n"
+"POT-Creation-Date: 2026-12-19 00:01+0000\n"
 "PO-Revision-Date: 2026-09-20 11:51+0800\n"
 "Last-Translator: KairikiFedora <13278297951@sina.cn>\n"
 "Language-Team: KairikiFedora <13278297951@sina.cn>\n"
@@ -155,102 +155,108 @@ msgstr "发送邮件"
 msgid "More projects"
 msgstr "更多项目"
 
-#: package/contents/ui/config.qml:115 package/contents/ui/config.qml:156
-#: package/contents/ui/config.qml:651 package/contents/ui/config.qml:876
-#: package/contents/ui/config.qml:1054
+#: package/contents/ui/config.qml:115 package/contents/ui/config.qml:160
+#: package/contents/ui/config.qml:659 package/contents/ui/config.qml:888
+#: package/contents/ui/config.qml:1070
 #, kde-format
 msgid "Never"
 msgstr "从不"
 
-#: package/contents/ui/config.qml:119 package/contents/ui/config.qml:152
+#: package/contents/ui/config.qml:119 package/contents/ui/config.qml:156
 #, kde-format
 msgid "Always"
 msgstr "始终开启"
 
-#: package/contents/ui/config.qml:126 package/contents/ui/config.qml:163
-#: package/contents/ui/config.qml:864 package/contents/ui/config.qml:1042
+#: package/contents/ui/config.qml:126 package/contents/ui/config.qml:167
+#: package/contents/ui/config.qml:872 package/contents/ui/config.qml:1054
 #, kde-format
 msgid "Maximized or full-screen windows"
 msgstr "窗口最大化或全屏时"
 
-#: package/contents/ui/config.qml:130 package/contents/ui/config.qml:167
-#: package/contents/ui/config.qml:868 package/contents/ui/config.qml:1046
+#: package/contents/ui/config.qml:130 package/contents/ui/config.qml:171
+#: package/contents/ui/config.qml:876 package/contents/ui/config.qml:1058
+#, fuzzy, kde-format
+msgid "Full-screen windows"
+msgstr "窗口最大化或全屏时"
+
+#: package/contents/ui/config.qml:134 package/contents/ui/config.qml:175
+#: package/contents/ui/config.qml:880 package/contents/ui/config.qml:1062
 #, kde-format
 msgid "Active window"
 msgstr "有窗口活跃时"
 
-#: package/contents/ui/config.qml:134 package/contents/ui/config.qml:171
-#: package/contents/ui/config.qml:872 package/contents/ui/config.qml:1050
+#: package/contents/ui/config.qml:138 package/contents/ui/config.qml:179
+#: package/contents/ui/config.qml:884 package/contents/ui/config.qml:1066
 #, kde-format
 msgid "At least one window is visible"
 msgstr "至少一个窗口可见时"
 
-#: package/contents/ui/config.qml:148
+#: package/contents/ui/config.qml:152
 #, kde-format
 msgid "Video is paused"
 msgstr "视频暂停"
 
-#: package/contents/ui/config.qml:196
+#: package/contents/ui/config.qml:204
 #, kde-format
 msgid "Default"
 msgstr "默认值"
 
-#: package/contents/ui/config.qml:302
+#: package/contents/ui/config.qml:310
 #, kde-format
 msgid "Version:"
 msgstr "版本："
 
-#: package/contents/ui/config.qml:308
+#: package/contents/ui/config.qml:316
 #, kde-format
 msgid "Warning"
 msgstr "警告"
 
-#: package/contents/ui/config.qml:311
+#: package/contents/ui/config.qml:319
 #, kde-format
 msgid "Click to show"
 msgstr "点击展开"
 
-#: package/contents/ui/config.qml:342 package/contents/ui/config.qml:1661
+#: package/contents/ui/config.qml:350 package/contents/ui/config.qml:1690
 #, kde-format
 msgid "Videos"
 msgstr "视频"
 
-#: package/contents/ui/config.qml:347
+#: package/contents/ui/config.qml:355
 #, kde-format
 msgid "Playback"
 msgstr "播放"
 
-#: package/contents/ui/config.qml:352
+#: package/contents/ui/config.qml:360
 #, kde-format
 msgid "Desktop Effects"
 msgstr "桌面特效"
 
-#: package/contents/ui/config.qml:357
+#: package/contents/ui/config.qml:365
 #, kde-format
 msgid "Advanced"
 msgstr "高级"
 
-#: package/contents/ui/config.qml:362
+#: package/contents/ui/config.qml:370
 #, kde-format
 msgid "Donate"
 msgstr "捐款"
 
-#: package/contents/ui/config.qml:375
+#: package/contents/ui/config.qml:383
 #, kde-format
 msgid "Enable debug:"
 msgstr "调试设置："
 
-#: package/contents/ui/config.qml:376
+#: package/contents/ui/config.qml:384
 #, kde-format
 msgid "Show information overlay and print debug messages to the system log"
 msgstr "显示信息浮层并将调试信息打印到系统日志"
 
-#: package/contents/ui/config.qml:384
+#: package/contents/ui/config.qml:392
 #, kde-format
 msgid "Videos are loaded in RAM, bigger files will use more system resources!"
 msgstr "视频将被加载进内存，因此更大的文件将会占用更多系统资源！"
 
-#: package/contents/ui/config.qml:391
+#: package/contents/ui/config.qml:399
 #, kde-format
 msgid ""
 "Crashes/Black screen? Try changing the Qt Media Backend to gstreamer.<br>To "
@@ -264,126 +270,126 @@ msgstr ""
 "^VideoUrls=.*$/VideoUrls=/g' $HOME/.config/plasma-org.kde.plasma.desktop-"
 "appletsrc $HOME/.config/kscreenlockerrc</code></strong>"
 
-#: package/contents/ui/config.qml:396
+#: package/contents/ui/config.qml:404
 #, kde-format
 msgid "Qt Media backend instructions"
 msgstr "Qt Media后端相关指南"
 
-#: package/contents/ui/config.qml:406
+#: package/contents/ui/config.qml:414
 #, kde-format
 msgid ""
 "Make sure to enable Hardware video acceleration in your system to reduce CPU/"
 "GPU usage when videos are playing."
 msgstr "启用硬件加速可以在视频播放时降低CPU和GPU的资源消耗。"
 
-#: package/contents/ui/config.qml:411
+#: package/contents/ui/config.qml:419
 #, kde-format
 msgid "Learn how"
 msgstr "了解更多"
 
-#: package/contents/ui/config.qml:421
+#: package/contents/ui/config.qml:429
 #, kde-format
 msgid "Hardware Video Decoding "
 msgstr "硬件视频解码"
 
-#: package/contents/ui/config.qml:426
+#: package/contents/ui/config.qml:434
 #, kde-format
 msgid "Positioning:"
 msgstr "位置："
 
-#: package/contents/ui/config.qml:432
+#: package/contents/ui/config.qml:440
 #, kde-format
 msgid "Stretch"
 msgstr "拉伸"
 
-#: package/contents/ui/config.qml:436
+#: package/contents/ui/config.qml:444
 #, kde-format
 msgid "Keep Proportions"
 msgstr "保持比例"
 
-#: package/contents/ui/config.qml:440
+#: package/contents/ui/config.qml:448
 #, kde-format
 msgid "Scaled and Cropped"
 msgstr "缩放并裁剪"
 
-#: package/contents/ui/config.qml:454
+#: package/contents/ui/config.qml:462
 #, kde-format
 msgid "Day-night switch:"
 msgstr "昼夜切换："
 
-#: package/contents/ui/config.qml:462 package/contents/ui/config.qml:1726
+#: package/contents/ui/config.qml:470 package/contents/ui/config.qml:1755
 #, kde-format
 msgid "Disabled"
 msgstr "已禁用"
 
-#: package/contents/ui/config.qml:464
+#: package/contents/ui/config.qml:472
 #, kde-format
 msgid "All videos will be played"
 msgstr "将播放所有视频"
 
-#: package/contents/ui/config.qml:467
+#: package/contents/ui/config.qml:475
 #, kde-format
 msgid "Plasma style"
 msgstr "Plasma 风格"
 
-#: package/contents/ui/config.qml:469
+#: package/contents/ui/config.qml:477
 #, kde-format
 msgid "Current Plasma style's color scheme (light/dark)"
 msgstr "当前 Plasma 风格的配色方案（明/暗）"
 
-#: package/contents/ui/config.qml:472
+#: package/contents/ui/config.qml:480
 #, kde-format
 msgid "Custom times"
 msgstr "自定义时间"
 
-#: package/contents/ui/config.qml:474
+#: package/contents/ui/config.qml:482
 #, kde-format
 msgid "Set custom sunrise/sunset times"
 msgstr "设置自定义日出/日落时间"
 
-#: package/contents/ui/config.qml:477
+#: package/contents/ui/config.qml:485
 #, kde-format
 msgid "Day-night cycle"
 msgstr "昼夜循环"
 
-#: package/contents/ui/config.qml:479
+#: package/contents/ui/config.qml:487
 #, kde-format
 msgid "Use KDE's Day-Night Cycle service"
 msgstr "使用 KDE 的昼夜循环服务"
 
-#: package/contents/ui/config.qml:482
+#: package/contents/ui/config.qml:490
 #, kde-format
 msgid "Always day"
 msgstr "始终为白天"
 
-#: package/contents/ui/config.qml:484
+#: package/contents/ui/config.qml:492
 #, kde-format
 msgid "Only play videos set to the day phase"
 msgstr "仅播放设置为白天阶段的视频"
 
-#: package/contents/ui/config.qml:487
+#: package/contents/ui/config.qml:495
 #, kde-format
 msgid "Always night"
 msgstr "始终为夜晚"
 
-#: package/contents/ui/config.qml:489
+#: package/contents/ui/config.qml:497
 #, kde-format
 msgid "Only play videos set to the night phase"
 msgstr "仅播放设置为夜晚阶段的视频"
 
-#: package/contents/ui/config.qml:523
+#: package/contents/ui/config.qml:531
 #, kde-format
 msgctxt "@action:button Configure day-night cycle times"
 msgid "Configure…"
 msgstr "配置…"
 
-#: package/contents/ui/config.qml:530
+#: package/contents/ui/config.qml:538
 #, kde-format
 msgctxt "@action:button Configure custom day-night times"
 msgid "Configure"
 msgstr "配置"
 
-#: package/contents/ui/config.qml:542
+#: package/contents/ui/config.qml:550
 #, kde-format
 msgid ""
 "⚠ The C++ plugin is not available, this feature will not work. Switch to the "
@@ -394,75 +400,75 @@ msgstr ""
 "Wallpaper Reborn 软件包（如果可用），或从源码编译插件。参见<a href='%1'>安装"
 "说明</a>。"
 
-#: package/contents/ui/config.qml:551
+#: package/contents/ui/config.qml:559
 #, kde-format
 msgid "Sunrise:"
 msgstr "日出："
 
-#: package/contents/ui/config.qml:556
+#: package/contents/ui/config.qml:564
 #, kde-format
 msgid "Sunset:"
 msgstr "日落："
 
-#: package/contents/ui/config.qml:562
+#: package/contents/ui/config.qml:570
 #, kde-format
 msgid "Transition duration:"
 msgstr "过渡时长："
 
-#: package/contents/ui/config.qml:574 package/contents/ui/config.qml:713
+#: package/contents/ui/config.qml:582 package/contents/ui/config.qml:721
 #, kde-format
 msgid "%1 minute"
 msgid_plural "%1 minutes"
 msgstr[0] "%1分钟"
 
-#: package/contents/ui/config.qml:588
+#: package/contents/ui/config.qml:596
 #, kde-format
 msgid "Background:"
 msgstr "背景："
 
-#: package/contents/ui/config.qml:591
+#: package/contents/ui/config.qml:599
 #, kde-format
 msgid "Blur"
 msgstr "模糊"
 
-#: package/contents/ui/config.qml:609
+#: package/contents/ui/config.qml:617
 #, kde-format
 msgid "radius: %1px"
 msgstr "半径：%1像素"
 
-#: package/contents/ui/config.qml:618 package/contents/ui/config.qml:1001
+#: package/contents/ui/config.qml:626 package/contents/ui/config.qml:1013
 #, kde-format
 msgid ""
 "Quality of the blur is reduced if value exceeds 64. Higher values may cause "
 "the blur to stop working!"
 msgstr "大于64的值会导致模糊质量下降，进一步提升可能会导致其完全失效！"
 
-#: package/contents/ui/config.qml:632
+#: package/contents/ui/config.qml:640
 #, kde-format
 msgid "Solid color"
 msgstr "纯色"
 
-#: package/contents/ui/config.qml:638
+#: package/contents/ui/config.qml:646
 #, kde-format
 msgid "Select Background Color"
 msgstr "选择背景色："
 
-#: package/contents/ui/config.qml:646
+#: package/contents/ui/config.qml:654
 #, kde-format
 msgid "Change Wallpaper:"
 msgstr "更换壁纸："
 
-#: package/contents/ui/config.qml:655
+#: package/contents/ui/config.qml:663
 #, kde-format
 msgid "Slideshow"
 msgstr "幻灯片"
 
-#: package/contents/ui/config.qml:659
+#: package/contents/ui/config.qml:667
 #, kde-format
 msgid "On a Timer"
 msgstr "定时"
 
-#: package/contents/ui/config.qml:671
+#: package/contents/ui/config.qml:679
 #, kde-format
 msgid ""
 "Automatically play the next video using the selected strategy. You can also "
@@ -472,55 +478,55 @@ msgstr ""
 "按照所选策略自动选择下一个视频并播放。您也可以在桌面上右键选择<strong>“下一个"
 "视频”</strong>以手动切换。"
 
-#: package/contents/ui/config.qml:692
+#: package/contents/ui/config.qml:700
 #, kde-format
 msgid "%1 hour"
 msgid_plural "%1 hours"
 msgstr[0] "%1小时"
 
-#: package/contents/ui/config.qml:734
+#: package/contents/ui/config.qml:742
 #, kde-format
 msgid "%1 second"
 msgid_plural "%1 seconds"
 msgstr[0] "%1秒"
 
-#: package/contents/ui/config.qml:744
+#: package/contents/ui/config.qml:752
 #, kde-format
 msgid "Random order:"
 msgstr "随机顺序："
 
-#: package/contents/ui/config.qml:750
+#: package/contents/ui/config.qml:758
 #, kde-format
 msgid "Resume last video on startup:"
 msgstr "启动时恢复播放上一个视频："
 
-#: package/contents/ui/config.qml:755 package/contents/ui/config.qml:1070
+#: package/contents/ui/config.qml:763 package/contents/ui/config.qml:1086
 #, kde-format
 msgid "Speed:"
 msgstr "播放速度："
 
-#: package/contents/ui/config.qml:776 package/contents/ui/config.qml:940
-#: package/contents/ui/config.qml:1090
+#: package/contents/ui/config.qml:784 package/contents/ui/config.qml:952
+#: package/contents/ui/config.qml:1106
 #, kde-format
 msgid "Reset to default"
 msgstr "恢复默认值"
 
-#: package/contents/ui/config.qml:782
+#: package/contents/ui/config.qml:790
 #, kde-format
 msgid "Crossfade (Beta):"
 msgstr "平滑淡入淡出（Beta）："
 
-#: package/contents/ui/config.qml:788
+#: package/contents/ui/config.qml:796
 #, kde-format
 msgid "Duration:"
 msgstr "持续时间："
 
-#: package/contents/ui/config.qml:806 package/contents/ui/config.qml:841
+#: package/contents/ui/config.qml:814 package/contents/ui/config.qml:849
 #, kde-format
 msgid "%1ms"
 msgstr "%1毫秒"
 
-#: package/contents/ui/config.qml:814
+#: package/contents/ui/config.qml:822
 #, kde-format
 msgid ""
 "Adds a smooth transition between videos. <strong>Uses additional Memory and "
@@ -528,12 +534,12 @@ msgid ""
 msgstr ""
 "在视频间增加平滑过渡。<strong>需要消耗额外内存并可能导致播放问题。</strong>"
 
-#: package/contents/ui/config.qml:825
+#: package/contents/ui/config.qml:833
 #, kde-format
 msgid "Load ahead time:"
 msgstr "预加载时间："
 
-#: package/contents/ui/config.qml:848
+#: package/contents/ui/config.qml:856
 #, kde-format
 msgid ""
 "Loads the next video before the current one finishes to prevent blank frames "
@@ -542,42 +548,42 @@ msgstr ""
 "在当前视频结束前预加载下一个视频，以避免视频之间出现黑屏帧。如果仍能看到黑屏"
 "帧，请增大此值。"
 
-#: package/contents/ui/config.qml:854
+#: package/contents/ui/config.qml:862
 #, kde-format
 msgid "Filter windows:"
 msgstr "检索窗口时："
 
-#: package/contents/ui/config.qml:855
+#: package/contents/ui/config.qml:863
 #, kde-format
 msgid "This screen only"
 msgstr "只包含当前屏幕上的窗口"
 
-#: package/contents/ui/config.qml:861
+#: package/contents/ui/config.qml:869
 #, kde-format
 msgid "Pause:"
 msgstr "自动暂停："
 
-#: package/contents/ui/config.qml:891
+#: package/contents/ui/config.qml:903
 #, kde-format
 msgid "Mute:"
 msgstr "自动静音："
 
-#: package/contents/ui/config.qml:905
+#: package/contents/ui/config.qml:917
 #, kde-format
 msgid "Audio device:"
 msgstr "声音设备："
 
-#: package/contents/ui/config.qml:924
+#: package/contents/ui/config.qml:936
 #, kde-format
 msgid "Volume:"
 msgstr "音量："
 
-#: package/contents/ui/config.qml:948
+#: package/contents/ui/config.qml:960
 #, kde-format
 msgid "Audio fade in/out (seconds):"
 msgstr "音频淡入淡出（秒）："
 
-#: package/contents/ui/config.qml:956
+#: package/contents/ui/config.qml:968
 #, kde-format
 msgid ""
 "Gradually increase and decrease the volume at the beginning and end of "
@@ -588,75 +594,75 @@ msgstr ""
 "在视频开头和结尾逐渐增大和减小音量。如果启用了交叉淡入淡出，最终音量为交叉淡"
 "入淡出产生的音量与音频淡入淡出产生的音量的乘积。"
 
-#: package/contents/ui/config.qml:962
+#: package/contents/ui/config.qml:974
 #, kde-format
 msgid "Blur:"
 msgstr "自动模糊："
 
-#: package/contents/ui/config.qml:976
+#: package/contents/ui/config.qml:988
 #, kde-format
 msgid "Radius:"
 msgstr "半径："
 
-#: package/contents/ui/config.qml:992
+#: package/contents/ui/config.qml:1004
 #, kde-format
 msgid "%1px"
 msgstr "%1像素"
 
-#: package/contents/ui/config.qml:1011
+#: package/contents/ui/config.qml:1023
 #, kde-format
 msgid "Animation duration:"
 msgstr "动画持续时长："
 
-#: package/contents/ui/config.qml:1029
+#: package/contents/ui/config.qml:1041
 #, kde-format
 msgctxt "animation duration"
 msgid "%1ms"
 msgstr "%1毫秒"
 
-#: package/contents/ui/config.qml:1039
+#: package/contents/ui/config.qml:1051
 #, kde-format
 msgid "Alternative speed:"
 msgstr "自动采用第二速度："
 
-#: package/contents/ui/config.qml:1096
+#: package/contents/ui/config.qml:1112
 #, kde-format
 msgid "On battery below:"
 msgstr "电池电量阈值："
 
-#: package/contents/ui/config.qml:1112
+#: package/contents/ui/config.qml:1128
 #, kde-format
 msgctxt "battery level e.g 10%"
 msgid "%1%"
 msgstr "%1%"
 
-#: package/contents/ui/config.qml:1120
+#: package/contents/ui/config.qml:1136
 #, kde-format
 msgid "Pause video"
 msgstr "自动暂停视频"
 
-#: package/contents/ui/config.qml:1125
+#: package/contents/ui/config.qml:1141
 #, kde-format
 msgid "Disable blur"
 msgstr "自动禁用模糊"
 
-#: package/contents/ui/config.qml:1131
+#: package/contents/ui/config.qml:1147
 #, kde-format
 msgid "Pause on screen off:"
 msgstr "屏幕关闭时暂停："
 
-#: package/contents/ui/config.qml:1136
+#: package/contents/ui/config.qml:1152
 #, kde-format
 msgid "Screen state command:"
 msgstr "查询屏幕状态命令："
 
-#: package/contents/ui/config.qml:1146
+#: package/contents/ui/config.qml:1162
 #, kde-format
 msgid ""
 "The command/script must return '0' (zero) or 'off' when the screen is off"
 msgstr "该命令或脚本应在屏幕关闭时返回字符串“0”或“off”。"
 
-#: package/contents/ui/config.qml:1160
+#: package/contents/ui/config.qml:1176
 #, kde-format
 msgid ""
 "Control how the Desktop Effects (e.g Overview or Peek at Desktop) affect the "
@@ -664,32 +670,32 @@ msgid ""
 msgstr ""
 "控制桌面特效（比如桌面概览）在生效时如何影响壁纸。名字应用英文逗号“,”分隔。"
 
-#: package/contents/ui/config.qml:1170
+#: package/contents/ui/config.qml:1186
 #, kde-format
 msgid "Play in:"
 msgstr "生效时播放："
 
-#: package/contents/ui/config.qml:1178
+#: package/contents/ui/config.qml:1194
 #, kde-format
 msgid "Pause in:"
 msgstr "生效时暂停："
 
-#: package/contents/ui/config.qml:1186
+#: package/contents/ui/config.qml:1202
 #, kde-format
 msgid "Show blur in:"
 msgstr "生效时启用模糊："
 
-#: package/contents/ui/config.qml:1194
+#: package/contents/ui/config.qml:1210
 #, kde-format
 msgid "Hide blur in:"
 msgstr "生效时禁用模糊："
 
-#: package/contents/ui/config.qml:1202
+#: package/contents/ui/config.qml:1218
 #, kde-format
 msgid "Alternative speed in:"
 msgstr "生效时启用第二速度："
 
-#: package/contents/ui/config.qml:1208
+#: package/contents/ui/config.qml:1224
 #, kde-format
 msgid ""
 "Currently enabled and <u><strong><font color='%1'>active</font></strong></u> "
@@ -697,12 +703,12 @@ msgid ""
 msgstr ""
 "目前启用的和<u><strong><font color='%1'>生效的</font></strong></u>桌面特效："
 
-#: package/contents/ui/config.qml:1218
+#: package/contents/ui/config.qml:1234
 #, kde-format
 msgid "Select to copy"
 msgstr "单击复制"
 
-#: package/contents/ui/config.qml:1248
+#: package/contents/ui/config.qml:1264
 #, kde-format
 msgid ""
 "See <a href=\"%1\">Improve performance by enabling Hardware Video "
@@ -711,7 +717,7 @@ msgstr ""
 "参见<a href=\"%1\">启用硬件视频加速以提升性能</a>，了解如何启用并验证其是否正"
 "常工作。"
 
-#: package/contents/ui/config.qml:1255
+#: package/contents/ui/config.qml:1271
 #, kde-format
 msgid ""
 "Everything in this page will also affect other programs running inside "
@@ -720,19 +726,19 @@ msgstr ""
 "本页面的所有设置也会影响 Plasma 中运行的其他程序，请确保更改后视频播放仍正常"
 "工作。"
 
-#: package/contents/ui/config.qml:1264
+#: package/contents/ui/config.qml:1280
 #, kde-format
 msgid "A logout is needed to apply these changes!"
 msgstr "需要注销以应用这些更改！"
 
-#: package/contents/ui/config.qml:1272
+#: package/contents/ui/config.qml:1288
 #, kde-format
 msgid ""
 "In case of issues, you can delete <strong>%1</strong> and logout or reboot "
 "to undo all the changes."
 msgstr "如遇问题，可删除<strong>%1</strong>并注销或重启以撤销所有更改。"
 
-#: package/contents/ui/config.qml:1281
+#: package/contents/ui/config.qml:1297
 #, kde-format
 msgid ""
 "These settings only apply to the Desktop and Lock screen, for them to also "
@@ -746,65 +752,70 @@ msgstr ""
 "luisbocanegra.smart.video.wallpaper.reborn.sh</strong>复制到<strong>/etc/"
 "profile.d/</strong>，或将其内容复制到<strong>/etc/environment</strong>。"
 
-#: package/contents/ui/config.qml:1289 package/contents/ui/config.qml:1924
+#: package/contents/ui/config.qml:1305 package/contents/ui/config.qml:1953
 #, kde-format
 msgid "Open containing folder"
 msgstr "打开所在的文件夹"
 
-#: package/contents/ui/config.qml:1300
-#, kde-format
-msgid "Pick one based on the GPUs in your system"
+#: package/contents/ui/config.qml:1316
+#, fuzzy, kde-format
+msgid "Pick one based on the GPU(s) in your system"
 msgstr "根据系统中的 GPU 选择一项"
 
-#: package/contents/ui/config.qml:1306
-#, kde-format
+#: package/contents/ui/config.qml:1322
+#, fuzzy, kde-format
 msgid ""
-"Intel only or paired with another vendor GPU:<br>- FFmpeg + VA-API "
-"acceleration backend + iHD VA-API driver<br>- FFmpeg + Quick Sync "
-"acceleration backend<br>- FFmpeg + Vulkan acceleration backend if Intel is "
-"the primary renderer or the other GPU does not support it"
+"Intel:<br>- FFmpeg + VA-API acceleration backend + iHD VA-API driver<br>- "
+"FFmpeg + Quick Sync acceleration backend<br>- FFmpeg + Vulkan acceleration "
+"backend if Intel is the primary renderer or the other GPU does not support it"
 msgstr ""
 "仅 Intel 或与其他厂商 GPU 搭配：<br>- FFmpeg + VA-API 加速后端 + iHD VA-API "
 "驱动<br>- FFmpeg + Quick Sync 加速后端<br>- 如果 Intel 是主渲染器或其他 GPU "
 "不支持，则使用 FFmpeg + Vulkan 加速后端"
 
-#: package/contents/ui/config.qml:1312
-#, kde-format
+#: package/contents/ui/config.qml:1328
+#, fuzzy, kde-format
 msgid ""
-"AMD only or paired with another vendor GPU:<br>- FFmpeg + VA-API "
-"acceleration backend + radeonsi VA-API driver<br>- FFmpeg + Vulkan "
-"acceleration backend if AMD is the primary renderer or the other GPU does "
-"not support it"
+"AMD:<br>- FFmpeg + VA-API acceleration backend + radeonsi VA-API driver<br>- "
+"FFmpeg + Vulkan acceleration backend if AMD is the primary renderer or the "
+"other GPU does not support it"
 msgstr ""
 "仅 AMD 或与其他厂商 GPU 搭配：<br>- FFmpeg + VA-API 加速后端 + radeonsi VA-"
 "API 驱动<br>- 如果 AMD 是主渲染器或其他 GPU 不支持，则使用 FFmpeg + Vulkan 加"
 "速后端"
 
-#: package/contents/ui/config.qml:1318
-#, kde-format
+#: package/contents/ui/config.qml:1334
+#, fuzzy, kde-format
 msgid ""
-"NVIDIA only or paired with another vendor GPU:<br>- FFmpeg + cuda "
-"acceleration backend<br>- FFmpeg + Vulkan acceleration backend if NVIDIA is "
-"the primary renderer or the other GPU does not support it"
+"NVIDIA:<br>- FFmpeg + cuda acceleration backend<br>- FFmpeg + Vulkan "
+"acceleration backend if NVIDIA is the primary renderer or the other GPU does "
+"not support it"
 msgstr ""
 "仅 NVIDIA 或与其他厂商 GPU 搭配：<br>- FFmpeg + CUDA 加速后端<br>- 如果 "
 "NVIDIA 是主渲染器或其他 GPU 不支持，则使用 FFmpeg + Vulkan 加速后端"
 
 #: package/contents/ui/config.qml:1340
 #, kde-format
+msgid ""
+"CPU (disables hardware acceleration):<br>- FFmpeg + software acceleration "
+"backend"
+msgstr ""
+
+#: package/contents/ui/config.qml:1362
+#, kde-format
 msgid "Media backend:"
 msgstr "媒体后端："
 
-#: package/contents/ui/config.qml:1343 package/contents/ui/config.qml:1371
-#: package/contents/ui/config.qml:1388 package/contents/ui/config.qml:1449
-#: package/contents/ui/config.qml:1460 package/contents/ui/config.qml:1478
+#: package/contents/ui/config.qml:1365 package/contents/ui/config.qml:1393
+#: package/contents/ui/config.qml:1411 package/contents/ui/config.qml:1478
 #: package/contents/ui/config.qml:1489 package/contents/ui/config.qml:1507
-#: package/contents/ui/config.qml:1543
+#: package/contents/ui/config.qml:1518 package/contents/ui/config.qml:1536
+#: package/contents/ui/config.qml:1572
 #, kde-format
 msgid "System default"
 msgstr "系统默认"
 
-#: package/contents/ui/config.qml:1349
+#: package/contents/ui/config.qml:1371
 #, kde-format
 msgid ""
 "By default Qt will use the FFmpeg backend, if it causes playback issues in "
@@ -818,72 +829,84 @@ msgstr ""
 "件包为<strong>qt6-multimedia-ffmpeg</strong>和<strong>qt6-multimedia-"
 "gstreamer</strong>。"
 
-#: package/contents/ui/config.qml:1371 package/contents/ui/config.qml:1449
+#: package/contents/ui/config.qml:1393 package/contents/ui/config.qml:1478
 #, kde-format
 msgid "Current value:"
 msgstr "当前值："
 
-#: package/contents/ui/config.qml:1379
+#: package/contents/ui/config.qml:1401
 #, kde-format
 msgid "Hardware acceleration backend:"
 msgstr "硬件加速后端："
 
-#: package/contents/ui/config.qml:1389
+#: package/contents/ui/config.qml:1412
 #, kde-format
 msgid "Let the system decide"
 msgstr "由系统决定"
 
-#: package/contents/ui/config.qml:1393
+#: package/contents/ui/config.qml:1416
 #, kde-format
 msgid "CUDA"
 msgstr "CUDA"
 
-#: package/contents/ui/config.qml:1394
-#, kde-format
-msgid "NVIDIA and older AMD only"
-msgstr "仅 NVIDIA 和旧版 AMD"
+#: package/contents/ui/config.qml:1417
+#, fuzzy, kde-format
+msgid "NVIDIA only"
+msgstr "旧版，仅 NVIDIA"
 
-#: package/contents/ui/config.qml:1398
+#: package/contents/ui/config.qml:1421
 #, kde-format
 msgid "Quick Sink Video"
 msgstr "Quick Sink Video"
 
-#: package/contents/ui/config.qml:1399
+#: package/contents/ui/config.qml:1422
 #, kde-format
 msgid "Intel only"
 msgstr "仅 Intel"
 
-#: package/contents/ui/config.qml:1403
+#: package/contents/ui/config.qml:1426
 #, kde-format
 msgid "Video Acceleration API (VA-API)"
 msgstr "视频加速 API（VA-API）"
 
-#: package/contents/ui/config.qml:1404
+#: package/contents/ui/config.qml:1427
 #, kde-format
 msgid "Intel, AMD and NVIDIA with nvidia-vaapi-driver"
 msgstr "Intel、AMD 及安装了 nvidia-vaapi-driver 的 NVIDIA"
 
-#: package/contents/ui/config.qml:1408
+#: package/contents/ui/config.qml:1431
 #, kde-format
 msgid "VDPAU"
 msgstr "VDPAU"
 
-#: package/contents/ui/config.qml:1409
+#: package/contents/ui/config.qml:1432
 #, kde-format
 msgid "Legacy, NVIDIA only"
 msgstr "旧版，仅 NVIDIA"
 
-#: package/contents/ui/config.qml:1413
+#: package/contents/ui/config.qml:1436
 #, kde-format
 msgid "Vulkan"
 msgstr "Vulkan"
 
-#: package/contents/ui/config.qml:1414
+#: package/contents/ui/config.qml:1437
 #, kde-format
 msgid "NVIDIA, Intel and AMD, needs GPU and driver support"
 msgstr "NVIDIA、Intel 和 AMD，需要 GPU 和驱动支持"
 
-#: package/contents/ui/config.qml:1443
+#: package/contents/ui/config.qml:1441
+#, kde-format
+msgid "Software"
+msgstr ""
+
+#: package/contents/ui/config.qml:1442
+#, kde-format
+msgid ""
+"Uses the CPU for decoding. Improves format compatibility and uses less VRAM, "
+"but increases CPU usage"
+msgstr ""
+
+#: package/contents/ui/config.qml:1472
 #, kde-format
 msgid ""
 "You can use this to force a specific gpu, for example by setting "
@@ -897,40 +920,40 @@ msgstr ""
 "意，这在某些配置下可能无法工作。如需帮助，请在 GitHub 上提交 issue 或在 "
 "Discord 服务器上联系我。"
 
-#: package/contents/ui/config.qml:1457
+#: package/contents/ui/config.qml:1486
 #, kde-format
 msgid "VA-API driver:"
 msgstr "VA-API 驱动："
 
-#: package/contents/ui/config.qml:1472
+#: package/contents/ui/config.qml:1501
 #, kde-format
 msgid ""
 "Select the VA-API driver to use. See the link at the top of this section for "
 "the required system packages."
 msgstr "选择要使用的 VA-API 驱动。有关所需的系统软件包，请参阅本节顶部的链接。"
 
-#: package/contents/ui/config.qml:1478 package/contents/ui/config.qml:1507
-#: package/contents/ui/config.qml:1543
+#: package/contents/ui/config.qml:1507 package/contents/ui/config.qml:1536
+#: package/contents/ui/config.qml:1572
 #, kde-format
 msgid "Current value: "
 msgstr "当前值： "
 
-#: package/contents/ui/config.qml:1486
+#: package/contents/ui/config.qml:1515
 #, kde-format
 msgid "VDPAU driver:"
 msgstr "VDPAU 驱动："
 
-#: package/contents/ui/config.qml:1501
+#: package/contents/ui/config.qml:1530
 #, kde-format
 msgid "NVIDIA (and older AMD) not recommended or supported on modern hardware"
 msgstr "不建议在现代硬件上使用 NVIDIA（及旧版 AMD），不受支持"
 
-#: package/contents/ui/config.qml:1515
+#: package/contents/ui/config.qml:1544
 #, kde-format
 msgid "Disable hardware textures conversion:"
 msgstr "禁用硬件纹理转换："
 
-#: package/contents/ui/config.qml:1532
+#: package/contents/ui/config.qml:1561
 #, kde-format
 msgid ""
 "GPU-based conversion for decoded and rendered video frames can significantly "
@@ -944,7 +967,7 @@ msgstr ""
 "<br><code>eglCreateImage failed for plane 0 with error code 12300</"
 "code><br><code>vaExportSurfaceHandle failed</code>"
 
-#: package/contents/ui/config.qml:1643
+#: package/contents/ui/config.qml:1672
 #, kde-format
 msgid ""
 "No items found \n"
@@ -953,96 +976,96 @@ msgstr ""
 "没有找到项目\n"
 "请手动添加或将文件拖拽到此处"
 
-#: package/contents/ui/config.qml:1664
+#: package/contents/ui/config.qml:1693
 #, kde-format
 msgid "Actions…"
 msgstr "批量操作…"
 
-#: package/contents/ui/config.qml:1670
+#: package/contents/ui/config.qml:1699
 #, kde-format
 msgid "Disable all"
 msgstr "全部禁用"
 
-#: package/contents/ui/config.qml:1675
+#: package/contents/ui/config.qml:1704
 #, kde-format
 msgid "Enable all"
 msgstr "全部启用"
 
-#: package/contents/ui/config.qml:1680
+#: package/contents/ui/config.qml:1709
 #, kde-format
 msgid "Swap enabled state"
 msgstr "反转启用状态"
 
-#: package/contents/ui/config.qml:1685
+#: package/contents/ui/config.qml:1714
 #, kde-format
 msgid "Remove all"
 msgstr "全部移除"
 
-#: package/contents/ui/config.qml:1688
+#: package/contents/ui/config.qml:1717
 #, kde-format
 msgid "Remove all media?"
 msgstr "是否移除所有媒体？"
 
-#: package/contents/ui/config.qml:1698
+#: package/contents/ui/config.qml:1727
 #, kde-format
 msgid "Pick a file…"
 msgstr "选择文件…"
 
-#: package/contents/ui/config.qml:1703
+#: package/contents/ui/config.qml:1732
 #, kde-format
 msgid "Enter path or url"
 msgstr "手动输入文件路径或URL"
 
-#: package/contents/ui/config.qml:1722
+#: package/contents/ui/config.qml:1751
 #, kde-format
 msgid "Night"
 msgstr "夜晚"
 
-#: package/contents/ui/config.qml:1723
+#: package/contents/ui/config.qml:1752
 #, kde-format
 msgid "Sunrise"
 msgstr "日出"
 
-#: package/contents/ui/config.qml:1724
+#: package/contents/ui/config.qml:1753
 #, kde-format
 msgid "Day"
 msgstr "白天"
 
-#: package/contents/ui/config.qml:1725
+#: package/contents/ui/config.qml:1754
 #, kde-format
 msgid "Sunset"
 msgstr "日落"
 
-#: package/contents/ui/config.qml:1766
+#: package/contents/ui/config.qml:1795
 #, kde-format
 msgid "Preview"
 msgstr "预览"
 
-#: package/contents/ui/config.qml:1779
+#: package/contents/ui/config.qml:1808
 #, kde-format
 msgid "Whether or not this video will be played"
 msgstr "是否使用该文件"
 
-#: package/contents/ui/config.qml:1799
+#: package/contents/ui/config.qml:1828
 #, kde-format
 msgid "Local file or static url"
 msgstr "本地文件或完整URL路径"
 
-#: package/contents/ui/config.qml:1830
+#: package/contents/ui/config.qml:1859
 #, kde-format
 msgid ""
 "Playback speed for this video. Minimum accepted is 0.01, set to 0.0 to "
 "ignore this setting."
 msgstr "该视频文件的播放速度。最小值为0.01，使用0.0则采用全局配置。"
 
-#: package/contents/ui/config.qml:1847
+#: package/contents/ui/config.qml:1876
 #, kde-format
 msgid ""
 "Alternative playback speed for this video. Minimum accepted is 0.01, set to "
 "0.0 to ignore this setting."
 msgstr "该视频文件的第二播放速度。最小值为0.01，使用0.0则采用全局配置。"
 
-#: package/contents/ui/config.qml:1873
+#: package/contents/ui/config.qml:1902
 #, kde-format
 msgid ""
 "Phase of the day at which this video will play. If set to <strong>Disabled</"
@@ -1052,7 +1075,7 @@ msgstr ""
 "该视频播放的时段。如果设置为<strong>已禁用</strong>，则无论当前时段如何都会播"
 "放。<br>当前：<strong>%1</strong>"
 
-#: package/contents/ui/config.qml:1888
+#: package/contents/ui/config.qml:1917
 #, kde-format
 msgid ""
 "If enabled the video will repeat instead of playing the next one.<br>Use "
@@ -1062,87 +1085,91 @@ msgstr ""
 "如果启用，将循环该视频而非自动切入下一个。您仍可以在桌面上右键选择<strong>“下"
 "一个视频”</strong>以手动切换。"
 
-#: package/contents/ui/config.qml:1902
+#: package/contents/ui/config.qml:1931
 #, kde-format
 msgid "Pick a file"
 msgstr "选择文件"
 
-#: package/contents/ui/config.qml:1912
+#: package/contents/ui/config.qml:1941
 #, kde-format
 msgid "More actions"
 msgstr "更多操作"
 
-#: package/contents/ui/config.qml:1917
+#: package/contents/ui/config.qml:1946
 #, kde-format
 msgid "Open in default application…"
 msgstr "用默认应用程序打开…"
 
-#: package/contents/ui/config.qml:1932
+#: package/contents/ui/config.qml:1961
 #, kde-format
 msgid "Play this file only (disable all others)"
 msgstr "只启用该文件（禁用所有其他文件）"
 
-#: package/contents/ui/config.qml:1942
+#: package/contents/ui/config.qml:1971
 #, kde-format
 msgid "Remove media?"
 msgstr "是否移除媒体？"
 
-#: package/contents/ui/config.qml:1953
+#: package/contents/ui/config.qml:1982
 #, kde-format
 msgid "Remove from list"
 msgstr "从列表中移除"
 
-#: package/contents/ui/config.qml:2014
+#: package/contents/ui/config.qml:2045
 #, kde-format
 msgid "Pick a video file"
 msgstr "选择一个视频文件"
 
-#: package/contents/ui/config.qml:2015
+#: package/contents/ui/config.qml:2046
 #, kde-format
 msgid "All files"
 msgstr "所有文件"
 
-#: package/contents/ui/config.qml:2015
+#: package/contents/ui/config.qml:2046
 #, kde-format
 msgid "Video files"
 msgstr "视频文件"
 
-#: package/contents/ui/main.qml:385
+#: package/contents/ui/main.qml:397
 #, kde-format
 msgid "No video source \n"
 msgstr "没有视频源 \n"
 
-#: package/contents/ui/main.qml:610
+#: package/contents/ui/main.qml:622
 #, kde-format
 msgid "Next Video"
 msgstr "下一个视频"
 
-#: package/contents/ui/main.qml:620
+#: package/contents/ui/main.qml:632
 #, kde-format
 msgid "Pause"
 msgstr "暂停"
 
-#: package/contents/ui/main.qml:620
+#: package/contents/ui/main.qml:632
 #, kde-format
 msgid "Play"
 msgstr "播放"
 
-#: package/contents/ui/main.qml:622
+#: package/contents/ui/main.qml:634
 #, kde-format
 msgid "Default Playback"
 msgstr "默认播放"
 
-#: package/contents/ui/main.qml:644
+#: package/contents/ui/main.qml:656
 #, kde-format
 msgid "Mute"
 msgstr "静音"
 
-#: package/contents/ui/main.qml:644
+#: package/contents/ui/main.qml:656
 #, kde-format
 msgid "Unmute"
 msgstr "取消静音"
 
-#: package/contents/ui/main.qml:646
+#: package/contents/ui/main.qml:658
 #, kde-format
 msgid "Default Muting"
 msgstr "默认静音"
+
+#, kde-format
+#~ msgid "NVIDIA and older AMD only"
+#~ msgstr "仅 NVIDIA 和旧版 AMD"
