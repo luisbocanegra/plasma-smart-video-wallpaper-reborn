@@ -256,3 +256,20 @@ function gVariantTupleToArray(str) {
 function easeInOutCubic(x) {
   return x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
 }
+
+/**
+ * Get a human readable version of a video url for showing it in the UI,
+ * local files become a normal path, anything else is returned as is
+ * @param {string} filename Video filename (file:// url, path or remote url)
+ * @returns {string} e.g file:///home/me/%5Bcool%5D.mp4 > /home/me/[cool].mp4
+ */
+function getDisplayPath(filename) {
+  if (!filename.startsWith("file://")) return filename;
+  const path = filename.substring(7);
+  try {
+    return decodeURIComponent(path);
+  } catch (e) {
+    // has a % that is not part of an escape sequence
+    return path;
+  }
+}

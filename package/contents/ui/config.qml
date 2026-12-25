@@ -1815,7 +1815,8 @@ ColumnLayout {
                                 }
                                 Label {
                                     id: filenamePreview
-                                    text: itemDelegate.filename
+                                    text: Utils.getDisplayPath(itemDelegate.filename)
+                                    textFormat: Text.PlainText
                                     elide: Text.ElideRight
                                     Kirigami.Theme.inherit: true
                                     visible: (!filenameHoverHandler.hovered && !filenameTextField.cursorVisible) && itemDelegate.filename !== ""
