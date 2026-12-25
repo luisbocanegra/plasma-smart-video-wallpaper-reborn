@@ -25,6 +25,8 @@ Item {
         objectPath: "/Effects"
         iface: "org.freedesktop.DBus.Properties"
         method: "Get"
+        // without a signature plasma introspects the whole object on every single call
+        signature: "(ss)"
         arguments: ["org.kde.kwin.Effects", "activeEffects"]
     }
 
@@ -34,6 +36,7 @@ Item {
         objectPath: "/Effects"
         iface: "org.freedesktop.DBus.Properties"
         method: "Get"
+        signature: "(ss)"
         arguments: ["org.kde.kwin.Effects", "loadedEffects"]
     }
 
@@ -43,6 +46,7 @@ Item {
         objectPath: "/Effects"
         iface: "org.freedesktop.DBus.Properties"
         method: "Get"
+        signature: "(ss)"
         arguments: ["org.kde.kwin.Effects", "listOfEffects"]
     }
 
