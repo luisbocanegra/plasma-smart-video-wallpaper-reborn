@@ -22,10 +22,14 @@ Item {
     readonly property int _maxCleanupRetries: 2
     property string _activeMonitorCmd: ""
     property string _activeCleanupCmd: ""
+    // Generated once per component so monitors still get a unique, shell-safe ID
+    // when hosts like Plasma's WallpaperItem leave Plasmoid.id undefined.
+    readonly property string _fallbackInstanceId: `svwr-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`
+    readonly property string effectiveInstanceId: root.instanceId.trim() !== "" ? root.instanceId : root._fallbackInstanceId
 
     readonly property string toolsDir: Qt.resolvedUrl("./tools").toString().substring(7) + "/"
     readonly property string dbusMessageTool: toolsDir + "gdbus_get_signal.sh"
-    readonly property string monitorCmd: `"${dbusMessageTool}" ${busType} ${service} ${iface} ${path} ${method} id=${instanceId}`
+    readonly property string monitorCmd: `"${dbusMessageTool}" ${busType} ${service} ${iface} ${path} ${method} id=${root.effectiveInstanceId}`
 
     signal signalReceived(message: string)
 
@@ -37,11 +41,11 @@ Item {
     }
 
     function shouldStopActiveMonitor() {
-        return root._monitorRunning && (!root.enabled || !root.instanceId || root._activeMonitorCmd !== root.monitorCmd);
+        return root._monitorRunning && (!root.enabled || !root.effectiveInstanceId || root._activeMonitorCmd !== root.monitorCmd);
     }
 
     function scheduleRestart(delayMs) {
-        if (!root._ready || root._shuttingDown || !root.enabled || !root.instanceId) {
+        if (!root._ready || root._shuttingDown || !root.enabled || !root.effectiveInstanceId) {
             return;
         }
         restartTimer.interval = delayMs;
@@ -49,7 +53,7 @@ Item {
     }
 
     function startMonitor() {
-        if (!root._ready || root._shuttingDown || !root.enabled || !root.instanceId || root._handlingExit || root._monitorRunning || restartTimer.running) {
+        if (!root._ready || root._shuttingDown || !root.enabled || !root.effectiveInstanceId || root._handlingExit || root._monitorRunning || restartTimer.running) {
             return;
         }
         root._stopRequested = false;
@@ -108,7 +112,7 @@ Item {
             const wasStopped = root._stopRequested;
             root._stopRequested = false;
 
-            if (root._shuttingDown || !root.enabled || !root.instanceId) {
+            if (root._shuttingDown || !root.enabled || !root.effectiveInstanceId) {
                 root._handlingExit = false;
                 return;
             }
@@ -187,7 +191,7 @@ Item {
         if (!root._ready || root._shuttingDown) {
             return;
         }
-        if (!root.instanceId || (root._monitorRunning && root._activeMonitorCmd !== root.monitorCmd)) {
+        if (!root.effectiveInstanceId || (root._monitorRunning && root._activeMonitorCmd !== root.monitorCmd)) {
             root.stopMonitor();
         } else if (root.enabled && !root._handlingExit) {
             root.startMonitor();
@@ -196,7 +200,7 @@ Item {
 
     Component.onCompleted: {
         root._ready = true;
-        if (!root._shuttingDown && root.enabled && root.instanceId) {
+        if (!root._shuttingDown && root.enabled && root.effectiveInstanceId) {
             // Wait briefly so callers like main.qml can finish updating lockScreenMode
             // before spawning gdbus_get_signal.sh
             root.scheduleRestart(100);
