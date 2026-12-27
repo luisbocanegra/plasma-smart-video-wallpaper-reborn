@@ -303,6 +303,11 @@ ColumnLayout {
     Component.onCompleted: {
         videosModel.initModel(cfg_VideoUrls);
         getAudioDevicesModel();
+        // Plasma < 6.4 can't scroll the page without an implicit height https://bugs.kde.org/show_bug.cgi?id=501584
+        if (typeof appearanceRoot !== "undefined" && appearanceRoot.implicitHeight === 0) {
+            const pageLayout = appearanceRoot.parentLayout.parent;
+            appearanceRoot.implicitHeight = Qt.binding(() => pageLayout.implicitHeight);
+        }
     }
 
     Kirigami.FormLayout {
